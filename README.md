@@ -7,3 +7,4 @@ Referring to the discussion between kyle-hinson and jcwarner-usgs (https://githu
 3. COAWST/WRF/frame/atm_coupler.F – This file allows WRF to receive UOCN and VOCN from the coupler.
 4. COAWST/WRF/phys/module_sf_sfclay.F – This file is used to call the MM5 scheme. If the flux scheme is changed in the future, this is where the modification would be made. Minor adjustments have been made here to ensure that future changes to the scheme do not affect the current current feedback.
 5. COAWST/WRF/phys/module_surface_driver.F – This file is used to compute wind stress. Here, UOCN and VOCN are subtracted, and the corresponding code is already in place.
+You can quickly locate my modifications by searching for 'txy'.
